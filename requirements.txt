@@ -1,0 +1,7 @@
+#you need the following requiremets for building this project
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter
